@@ -162,7 +162,7 @@ def main():
 
         for t, fraction, hidden in labels:
             x, y, w, h = map(int, t.box)
-            color = (0, 255, 0) if fraction >= VISIBLE_MIN and not hidden else (0, 0, 255)
+            color = (0, 255, 0) if fraction >= VISIBLE_MIN and not hidden else (255, 255, 255)
             text = f"{fraction * 100:.0f}% visible" + (" (lost)" if t.missed else "")
             if hidden:
                 text += " | covered: " + ", ".join(hidden)
