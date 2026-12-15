@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+*.pptx
+ignore/
+esp32code_no_sd/
